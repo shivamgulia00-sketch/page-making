@@ -1,0 +1,54 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.bar{
+
+    background-color: rgb(150, 185, 215);
+    padding: 20px;
+
+}
+
+.bar a{
+    text-decoration: none;
+    color: aliceblue;
+    padding: 10px;
+}
+
+    
+
+.card{
+
+    background-color: rgb(184, 184, 87);
+    width: 300px;
+    height: 350px;
+    padding: 10px;
+    display: inline-block
+}
+
+.img{
+    width: 90%;
+    height: 80%;
+    padding: 10px;
+}
+
+
+.tab{
+    background-color: rgb(220, 184, 138);
+    border-collapse: ;
+    width: 60%;
+    margin: 0px;
+    padding: 10px;
+    text-align: center;
+
+}
+
+.tr,th,td{
+    border: 1px solid;
+}
+
+
+    
+    
+
